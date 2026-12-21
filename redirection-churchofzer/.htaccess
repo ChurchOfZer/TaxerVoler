@@ -1,0 +1,6 @@
+# Goes in churchofzer.com/public_html/TiT/ (the conversation's old folder), alone: the old files are moved to
+# ~/taxervoler-backups first, because SiteGround's nginx would keep serving any file still there (index.html
+# included) without reading this .htaccess.
+# The conversation moved to https://www.libertarien.net/TaxerVoler/ : every old address is permanently redirected there.
+RewriteEngine On
+RewriteRule ^ https://www.libertarien.net/TaxerVoler/ [R=301,L]

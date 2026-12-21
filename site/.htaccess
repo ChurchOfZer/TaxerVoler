@@ -1,0 +1,25 @@
+# Taxer, c'est voler ? served at https://www.libertarien.net/TaxerVoler/
+#
+# The libertarien.net root .htaccess sends every unknown path to the React app.
+# Having RewriteEngine On here replaces those rules for this folder, so Apache
+# serves this folder's own index.html instead.
+# Note: SiteGround's nginx serves existing static files (html, css, js, json, images) itself, with long
+# browser caching, before this file is read. That is why index.html links its css/js with ?v=N (bump N after
+# each change) and why the page fetches conversation.json with cache: 'no-store'.
+Options -Indexes
+DirectoryIndex index.html
+
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+<IfModule mod_headers.c>
+  # Page, styles, script and conversation: always revalidated, so an update shows up at once.
+  <FilesMatch "\.(html|css|js|json)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # Fonts, images, logo: they never change.
+  <FilesMatch "\.(woff2|jpg|png|svg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
