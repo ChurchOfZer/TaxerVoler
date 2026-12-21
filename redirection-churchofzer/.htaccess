@@ -4,3 +4,6 @@
 # The conversation moved to https://www.libertarien.net/TaxerVoler/ : every old address is permanently redirected there.
 RewriteEngine On
 RewriteRule ^ https://www.libertarien.net/TaxerVoler/ [R=301,L]
+# /TiT without the final slash: the rule above does not see it (it is not inside the folder) and Apache would first
+# add the slash, a second redirect. RedirectMatch runs before that.
+RedirectMatch 301 ^/TiT$ https://www.libertarien.net/TaxerVoler/
