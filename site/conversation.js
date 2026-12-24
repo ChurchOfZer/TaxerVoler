@@ -364,6 +364,15 @@
     }
   }
 
+  async function copyAddress() {
+    try {
+      await navigator.clipboard.writeText('https://www.taxervoler.xyz');
+      toast('Adresse copiée : www.taxervoler.xyz');
+    } catch (e) {
+      toast('Adresse à recopier : www.taxervoler.xyz');
+    }
+  }
+
   let toastTimer = 0;
   function toast(message) {
     clearTimeout(toastTimer);
@@ -388,6 +397,7 @@
       case 'next': if (state.pos < state.path.length) goStep(state.pos + 1); break;
       case 'home': e.preventDefault(); goIntro(); break;
       case 'share': share(); break;
+      case 'copy-address': copyAddress(); break;
       default: break;
     }
   });

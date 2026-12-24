@@ -22,9 +22,9 @@
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="conversation.css?v=1">
+  <link rel="stylesheet" href="conversation.css?v=2">
   <script src="flow-engine.js?v=1" defer></script>
-  <script src="conversation.js?v=2" defer></script>
+  <script src="conversation.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
@@ -33,7 +33,8 @@
     <strong>Aperçu</strong> de la version en cours d'édition. Rien n'est enregistré, et votre vrai parcours n'est pas touché.
   </div>
 
-  <header class="site-header">
+  <!-- Replaced by the bar of libertarien.net (barre.js), except without JavaScript or in the preview of Gestion -->
+  <header class="site-header" data-barre-remplace>
     <div class="page site-header-row">
       <a class="brand" href="/" aria-label="Mouvement des Libertariens, accueil">
         <img src="logo.svg" width="36" height="36" alt="">
@@ -42,6 +43,7 @@
       <span class="header-tag">Taxer, c'est voler&nbsp;?</span>
     </div>
   </header>
+  <script src="barre.js?v=1"></script>
 
   <!-- Where the visitor is: shown during the conversation -->
   <div class="quiz-bar" id="quiz-bar" hidden>
@@ -72,6 +74,16 @@
           <li class="pill">Une question à la fois</li>
           <li class="pill">Anonyme&nbsp;: rien n’est envoyé</li>
         </ul>
+        <div class="address">
+          <span class="address-label" id="address-label">L'adresse à retenir et à partager</span>
+          <span class="address-row">
+            <a class="address-url" href="https://www.taxervoler.xyz" aria-describedby="address-label">www.<wbr>taxervoler.xyz</a>
+            <button type="button" class="btn btn-secondary" data-action="copy-address">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h12v12H9zM5 15H3V3h12v2"/></svg>
+              Copier
+            </button>
+          </span>
+        </div>
         <div class="actions" id="intro-actions">
           <button type="button" class="btn btn-accent btn-lg" disabled>Chargement…</button>
         </div>
