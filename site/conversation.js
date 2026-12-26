@@ -161,7 +161,7 @@
     const changed = current !== name;
     current = name;
     for (const [k, v] of Object.entries(views)) v.hidden = k !== name;
-    el.bar.hidden = name !== 'quiz';
+    el.bar.hidden = name === 'intro';
     return changed;
   }
 
@@ -169,6 +169,12 @@
 
   function applyMeta() {
     const meta = config.meta || {};
+    // The row « Partager » (partager.js): the address and the message chosen in Gestion, if any.
+    const share = meta.share || {};
+    document.querySelectorAll('mdl-partage').forEach((n) => {
+      if (share.url) n.setAttribute('adresse', share.url);
+      n.setAttribute('titre', plain(typography(share.text || '')) || plain(typography(meta.title || '')));
+    });
     if (meta.eyebrow) el.introEyebrow.textContent = typography(meta.eyebrow);
     if (meta.title) el.introTitle.innerHTML = md(meta.title);
     if (meta.lead) el.introLead.innerHTML = md(meta.lead);
@@ -244,7 +250,7 @@
     const ask = engine.askOf(st);
     el.ask.hidden = !ask;
     el.ask.innerHTML = ask ? md(ask) : '';
-    document.title = `${plain(typography(ask || stage.label || 'Conversation'))} · Taxer, c’est voler ?`;
+    document.title = `${plain(typography(ask || stage.label || 'Conversation'))} · Taxer = voler ?`;
 
     const options = st.error ? [] : engine.choices(st);
     const chosen = state.path[state.pos] && state.path[state.pos][0] === st.nodeId ? state.path[state.pos][1] : null;
@@ -307,7 +313,8 @@
   function showEnd() {
     const entering = show('end');
     const st = steps[state.pos];
-    document.title = `${plain(typography(st.node.title || 'Fin'))} · Taxer, c’est voler ?`;
+    drawStages(st);
+    document.title = `${plain(typography(st.node.title || 'Fin'))} · Taxer = voler ?`;
     el.endTitle.innerHTML = md(st.node.title || 'Merci d’avoir participé.');
     const you = youHtml(st);
     el.endYou.hidden = !you;
@@ -349,21 +356,6 @@
     goStep(0);
   }
 
-  async function share() {
-    const s = (config.meta && config.meta.share) || {};
-    const url = s.url || location.href.split('#')[0];
-    const text = typography(s.text || 'Taxer, c’est voler ?');
-    if (navigator.share) {
-      try { await navigator.share({ title: plain(typography((config.meta && config.meta.title) || 'Taxer, c’est voler ?')), text, url }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
-    }
-    try {
-      await navigator.clipboard.writeText(`${text} ${url}`);
-      toast('Lien copié dans le presse-papiers');
-    } catch (e) {
-      toast(`Partagez ce lien : ${url.replace(/^https?:\/\//, '')}`);
-    }
-  }
-
   async function copyAddress() {
     try {
       await navigator.clipboard.writeText('https://www.taxervoler.xyz');
@@ -396,7 +388,6 @@
       case 'prev': if (state.pos > 0) goStep(state.pos - 1); break;
       case 'next': if (state.pos < state.path.length) goStep(state.pos + 1); break;
       case 'home': e.preventDefault(); goIntro(); break;
-      case 'share': share(); break;
       case 'copy-address': copyAddress(); break;
       default: break;
     }

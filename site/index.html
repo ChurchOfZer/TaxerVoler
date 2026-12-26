@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Taxer, c'est voler ? · Conversation simulée</title>
-  <meta name="description" content="Taxer, c'est voler ? Une conversation simulée, polie et sereine, pour évaluer les principaux arguments pour et contre, en moins de 5 minutes.">
+  <title>Taxer = voler ? · Conversation simulée</title>
+  <meta name="description" content="Taxer = voler ? Une conversation simulée, polie et sereine, pour évaluer les principaux arguments pour et contre, en moins de 5 minutes.">
   <link rel="canonical" href="https://www.libertarien.net/TaxerVoler/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:title" content="Taxer, c'est voler ?">
+  <meta property="og:title" content="Taxer = voler ?">
   <meta property="og:description" content="Une conversation simulée pour peser les arguments, en moins de 5 minutes.">
   <meta property="og:url" content="https://www.libertarien.net/TaxerVoler/">
   <meta property="og:image" content="https://www.libertarien.net/TaxerVoler/images/og-image.jpg">
@@ -22,9 +22,12 @@
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="conversation.css?v=2">
+  <link rel="stylesheet" href="conversation.css?v=4">
   <script src="flow-engine.js?v=1" defer></script>
-  <script src="conversation.js?v=3" defer></script>
+  <script src="conversation.js?v=6" defer></script>
+  <script src="/partager.js?v=1" defer></script>
+  <link rel="stylesheet" href="/conversations/_page/votre-ia.css?v=5">
+  <script src="/conversations/_page/votre-ia.js?v=5" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
@@ -40,15 +43,15 @@
         <img src="logo.svg" width="36" height="36" alt="">
         <span>Mouvement<br class="br-xs"> des Libertariens</span>
       </a>
-      <span class="header-tag">Taxer, c'est voler&nbsp;?</span>
+      <span class="header-tag">Taxer = voler&nbsp;?</span>
     </div>
   </header>
-  <script src="barre.js?v=1"></script>
+  <script src="barre.js?v=5"></script>
 
-  <!-- Where the visitor is: shown during the conversation -->
+  <!-- The conversation and where the visitor is in it: shown from the first question to the end -->
   <div class="quiz-bar" id="quiz-bar" hidden>
     <div class="page quiz-bar-row">
-      <a class="quiz-bar-title" href="#" data-action="home">Taxer, c'est voler&nbsp;?</a>
+      <a class="quiz-bar-title" href="#" data-action="home">Taxer = voler&nbsp;?</a>
       <ol class="stages" id="stages" aria-label="Parties de la conversation"></ol>
       <span class="quiz-bar-count" id="stage-count"></span>
       <button type="button" class="btn btn-ghost btn-icon" data-action="restart" title="Recommencer depuis le début">
@@ -64,9 +67,9 @@
     <section class="view page intro" id="view-intro" aria-labelledby="intro-title">
       <div class="intro-text">
         <p class="eyebrow" id="intro-eyebrow">Conversation simulée · TaxerVoler.xyz</p>
-        <h1 id="intro-title" class="display">Taxer, c'est <em>voler</em>&nbsp;?</h1>
+        <h1 id="intro-title" class="display">Taxer = <em>voler</em>&nbsp;?</h1>
         <p class="lead" id="intro-lead">
-          Un bot poli et serein vous aide à évaluer les principaux arguments pour et contre l’affirmation selon laquelle
+          Prendre l’argent de quelqu’un sans son accord, est-ce encore un vol quand c’est l’État qui le prend&nbsp;? Un aimable bot vous aide à évaluer les principaux arguments pour et contre l’affirmation selon laquelle
           taxer, c’est voler, loin de l’agitation et de l’animosité des réseaux sociaux.
         </p>
         <ul class="pills" id="intro-pills" aria-label="En bref">
@@ -87,6 +90,7 @@
         <div class="actions" id="intro-actions">
           <button type="button" class="btn btn-accent btn-lg" disabled>Chargement…</button>
         </div>
+        <mdl-partage class="share"></mdl-partage>
         <noscript><p class="notice">Cette conversation a besoin de JavaScript pour fonctionner. Activez-le puis rechargez la page.</p></noscript>
       </div>
 
@@ -143,14 +147,11 @@
         <div class="result-body">
           <p class="you" id="end-you" hidden></p>
           <div class="say" id="end-say"></div>
+          <mdl-partage centre class="share"></mdl-partage>
           <div class="result-actions">
             <button type="button" class="btn btn-secondary" data-action="prev">
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
               Revenir en arrière
-            </button>
-            <button type="button" class="btn btn-secondary" data-action="share">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v14"/></svg>
-              <span>Partager</span>
             </button>
             <button type="button" class="btn btn-primary" data-action="restart">
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>
@@ -159,6 +160,8 @@
           </div>
         </div>
       </div>
+
+      <mdl-votre-ia slug="taxer-voler" titre="Taxer = voler ?"></mdl-votre-ia>
 
       <a class="card link-card" id="end-next" href="/QuizLiberal/" hidden>
         <span class="link-card-text">
@@ -176,14 +179,6 @@
     </section>
 
   </main>
-
-  <footer class="site-footer">
-    <div class="flame-rule"></div>
-    <div class="page site-footer-row">
-      <span>Taxer, c'est voler&nbsp;? · <a href="https://www.taxervoler.xyz">TaxerVoler.xyz</a></span>
-      <a href="/">Mouvement des Libertariens</a>
-    </div>
-  </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 </body>

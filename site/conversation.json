@@ -1,10 +1,14 @@
 {
   "format": 1,
   "meta": {
-    "title": "Taxer, c'est *voler* ?",
+    "title": "Taxer = *voler* ?",
     "eyebrow": "Conversation simulée · TaxerVoler.xyz",
-    "lead": "Un bot poli et serein vous aide à évaluer les principaux arguments pour et contre l'affirmation selon laquelle taxer, c'est voler, loin de l'agitation et de l'animosité des réseaux sociaux.",
-    "pills": ["Moins de 5 minutes", "Une question à la fois", "Anonyme : rien n'est envoyé"],
+    "lead": "Prendre l'argent de quelqu'un sans son accord, est-ce encore un vol quand c'est l'État qui le prend ? Un aimable bot vous aide à évaluer les principaux arguments pour et contre l'affirmation selon laquelle taxer, c'est voler, loin de l'agitation et de l'animosité des réseaux sociaux.",
+    "pills": [
+      "Moins de 5 minutes",
+      "Une question à la fois",
+      "Anonyme : rien n'est envoyé"
+    ],
     "startLabel": "Commencer la conversation",
     "howTitle": "Comment ça marche",
     "how": [
@@ -16,28 +20,42 @@
       {
         "title": "À propos de cette page",
         "say": [
-          { "text": "Vous êtes à bord d'une conversation simulée dont le but est d'évaluer les principaux arguments pour et contre l'affirmation selon laquelle taxer, c'est voler." },
-          { "text": "Ce bot est très poli, il reste serein et ne se laisse pas aller au sarcasme. Cela vous permet d'explorer ce sujet polarisant dans le calme, loin de l'agitation et de l'animosité des réseaux sociaux. Merci bot." }
+          {
+            "text": "Vous êtes à bord d'une conversation simulée dont le but est d'évaluer les principaux arguments pour et contre l'affirmation selon laquelle taxer, c'est voler."
+          },
+          {
+            "text": "Ce bot est très poli, il reste serein et ne se laisse pas aller au sarcasme. Cela vous permet d'explorer ce sujet polarisant dans le calme, loin de l'agitation et de l'animosité des réseaux sociaux. Merci bot."
+          }
         ]
       },
       {
         "title": "L'auteur",
         "say": [
-          { "text": "Script original anglophone conçu par [Tomasz Kaye](http://redshiftmedia.com) et publié sur [Is Taxation Theft?](http://exploreistaxationtheft.com/)" },
-          { "text": "Adapté par [Viande Tiède](http://www.zerocratie.org)." }
+          {
+            "text": "Script original anglophone conçu par [Tomasz Kaye](http://redshiftmedia.com) et publié sur [Is Taxation Theft?](http://exploreistaxationtheft.com/)"
+          },
+          {
+            "text": "Adapté par [Viande Tiède](http://www.zerocratie.org)."
+          }
         ]
       },
       {
         "title": "Cette conversation n'est-elle pas biaisée envers le point de vue libertarien ?",
         "say": [
-          { "text": "Bien sûr que si, puisque c'est le seul qui respecte la cohérence rationnelle, l'éthique et le réalisme dont ne peut faire l'économie une théorie sociale. Pour la démonstration détaillée, voir la bibliothèque en ligne sur [www.zerocracy.xyz](http://www.zerocracy.xyz)." },
-          { "text": "[Envoyez un fax à la rédaction](mailto:viande-tiede@zerocratie.org?Subject=Merci%20beaucoup) pour vos louanges et vos félicitations." }
+          {
+            "text": "Bien sûr que si, puisque c'est le seul qui respecte la cohérence rationnelle, l'éthique et le réalisme dont ne peut faire l'économie une théorie sociale. Pour la démonstration détaillée, voir la bibliothèque en ligne sur [www.zerocracy.xyz](http://www.zerocracy.xyz)."
+          },
+          {
+            "text": "[Envoyez un fax à la rédaction](mailto:viande-tiede@zerocratie.org?Subject=Merci%20beaucoup) pour vos louanges et vos félicitations."
+          }
         ]
       },
       {
         "title": "Comment la conversation est-elle conçue ?",
         "say": [
-          { "text": "Le script de cette conversation a d'abord été écrit avec le langage [Ink](https://www.inklestudios.com/ink), par le biais de l'éditeur [Inky](https://github.com/inkle/inky). Il est désormais tenu à jour depuis l'espace de gestion du [Mouvement des Libertariens](https://www.libertarien.net/)." }
+          {
+            "text": "Le script de cette conversation a d'abord été écrit avec le langage [Ink](https://www.inklestudios.com/ink), par le biais de l'éditeur [Inky](https://github.com/inkle/inky). Il est désormais tenu à jour depuis l'espace de gestion du [Mouvement des Libertariens](https://www.libertarien.net/)."
+          }
         ]
       }
     ],
@@ -49,14 +67,26 @@
     },
     "share": {
       "url": "https://www.taxervoler.xyz",
-      "text": "Taxer, c'est voler ? Une conversation simulée pour peser les arguments, en moins de 5 minutes."
+      "text": "Taxer = Voler ? Une conversation simulée pour peser les arguments, en moins de 5 minutes."
     }
   },
   "stages": [
-    { "id": "avis", "label": "Votre avis" },
-    { "id": "vol", "label": "Qu'est-ce que le vol ?" },
-    { "id": "objections", "label": "Les objections" },
-    { "id": "bilan", "label": "Bilan" }
+    {
+      "id": "avis",
+      "label": "Votre avis"
+    },
+    {
+      "id": "vol",
+      "label": "Qu'est-ce que le vol ?"
+    },
+    {
+      "id": "objections",
+      "label": "Les objections"
+    },
+    {
+      "id": "bilan",
+      "label": "Bilan"
+    }
   ],
   "start": "debut",
   "nodes": [
@@ -70,10 +100,19 @@
           "id": "contre",
           "label": "Je ne suis pas d'accord.",
           "reply": [
-            { "image": "images/manwoman.png", "alt": "Un homme et une femme se disputent." },
-            { "text": "Bien ! Je suis un bot spécialement conçu pour les personnes qui ne pensent pas que taxer, c'est voler." },
-            { "text": "Cela prend moins de cinq minutes." },
-            { "text": "Même si vous ne changez pas d'avis au terme de cette conversation simulée, elle vous aura sans doute permis de clarifier vos positions politiques." }
+            {
+              "image": "images/manwoman.png",
+              "alt": "Un homme et une femme se disputent."
+            },
+            {
+              "text": "Bien ! Je suis un bot spécialement conçu pour les personnes qui ne pensent pas que taxer, c'est voler."
+            },
+            {
+              "text": "Cela prend moins de cinq minutes."
+            },
+            {
+              "text": "Même si vous ne changez pas d'avis au terme de cette conversation simulée, elle vous aura sans doute permis de clarifier vos positions politiques."
+            }
           ],
           "next": "vol"
         },
@@ -81,8 +120,13 @@
           "id": "indecis",
           "label": "Je n'ai pas d'avis tranché, je voudrais en savoir davantage.",
           "reply": [
-            { "image": "images/womanandquestionmark.png", "alt": "Une femme perplexe, un point d'interrogation au-dessus de la tête." },
-            { "text": "Je comprends. Pour tirer le meilleur parti de cette conversation simulée, sélectionnez les réponses qui vous semblent les plus problématiques pour quelqu'un affirmant que taxer, c'est voler. Cela prend moins de cinq minutes." }
+            {
+              "image": "images/womanandquestionmark.png",
+              "alt": "Une femme perplexe, un point d'interrogation au-dessus de la tête."
+            },
+            {
+              "text": "Je comprends. Pour tirer le meilleur parti de cette conversation simulée, sélectionnez les réponses qui vous semblent les plus problématiques pour quelqu'un affirmant que taxer, c'est voler. Cela prend moins de cinq minutes."
+            }
           ],
           "next": "vol"
         },
@@ -90,9 +134,13 @@
           "id": "semblant",
           "label": "Tout à fait ! Mais j'aimerais prétendre être en désaccord pour explorer les réponses de cette conversation simulée.",
           "reply": [
-            { "text": "Bien ! À partir de maintenant, faites semblant d'être en désaccord avec le fait que taxer, c'est voler." }
+            {
+              "text": "Bien ! À partir de maintenant, faites semblant d'être en désaccord avec le fait que taxer, c'est voler."
+            }
           ],
-          "set": { "semblant": true },
+          "set": {
+            "semblant": true
+          },
           "next": "vol"
         }
       ]
@@ -107,7 +155,9 @@
           "id": "sans-consentement",
           "label": "Le vol est l'action de s'emparer de quelque chose sans le consentement de son propriétaire.",
           "reply": [
-            { "text": "Oui, je suis d'accord. Voici une autre question à propos de la propriété pour confirmer que nous sommes sur la même longueur d'onde." }
+            {
+              "text": "Oui, je suis d'accord. Voici une autre question à propos de la propriété pour confirmer que nous sommes sur la même longueur d'onde."
+            }
           ],
           "once": true,
           "next": "ile-deserte"
@@ -122,7 +172,9 @@
           "id": "injustifie",
           "label": "Le vol est l'appropriation *injustifiée* de quelque chose appartenant à quelqu'un d'autre.",
           "reply": [
-            { "text": "Je vois." }
+            {
+              "text": "Je vois."
+            }
           ],
           "once": true,
           "next": "vol-injustifie"
@@ -135,14 +187,34 @@
       "label": "L'île déserte",
       "stage": "vol",
       "say": [
-        { "image": "images/palmtree.png", "alt": "Un palmier sur une île." },
-        { "text": "Imaginez que vous échouez sur une île déserte. Il n'y a personne d'autre. Vous construisez un abri et y stockez les vivres que vous avez pu rassembler. Le lendemain, une autre personne s'échoue sur l'île." }
+        {
+          "image": "images/palmtree.png",
+          "alt": "Un palmier sur une île."
+        },
+        {
+          "text": "Imaginez que vous échouez sur une île déserte. Il n'y a personne d'autre. Vous construisez un abri et y stockez les vivres que vous avez pu rassembler. Le lendemain, une autre personne s'échoue sur l'île."
+        }
       ],
       "ask": "Estimez-vous être propriétaire des vivres ?",
       "choices": [
-        { "id": "oui", "label": "Oui, cette nourriture m'appartient.", "once": true, "next": "extorsion" },
-        { "id": "fiction", "label": "Non, la propriété est une fiction. En réalité, le plus fort accapare ce qu'il veut.", "once": true, "next": "propriete-fiction" },
-        { "id": "concept-legal", "label": "Non, la propriété peut seulement être un concept légal, cela n'a pas de sens en l'absence d'une autorité légale comme l'état.", "once": true, "next": "surfers" }
+        {
+          "id": "oui",
+          "label": "Oui, cette nourriture m'appartient.",
+          "once": true,
+          "next": "extorsion"
+        },
+        {
+          "id": "fiction",
+          "label": "Non, la propriété est une fiction. En réalité, le plus fort accapare ce qu'il veut.",
+          "once": true,
+          "next": "propriete-fiction"
+        },
+        {
+          "id": "concept-legal",
+          "label": "Non, la propriété peut seulement être un concept légal, cela n'a pas de sens en l'absence d'une autorité légale comme l'état.",
+          "once": true,
+          "next": "surfers"
+        }
       ]
     },
     {
@@ -151,9 +223,24 @@
       "stage": "vol",
       "ask": "Même si la propriété est une fiction, êtes-vous d'accord pour lui trouver une utilité quand il s'agit de régler un conflit ?",
       "choices": [
-        { "id": "oui", "label": "Oui, d'accord.", "once": true, "next": "extorsion" },
-        { "id": "avec-etat", "label": "Oui, mais seulement quand une entité telle que l'état existe pour la faire respecter.", "once": true, "next": "surfers" },
-        { "id": "non", "label": "Non. La propriété est un concept vide de sens.", "once": true, "next": "desaccord" }
+        {
+          "id": "oui",
+          "label": "Oui, d'accord.",
+          "once": true,
+          "next": "extorsion"
+        },
+        {
+          "id": "avec-etat",
+          "label": "Oui, mais seulement quand une entité telle que l'état existe pour la faire respecter.",
+          "once": true,
+          "next": "surfers"
+        },
+        {
+          "id": "non",
+          "label": "Non. La propriété est un concept vide de sens.",
+          "once": true,
+          "next": "desaccord"
+        }
       ]
     },
     {
@@ -161,13 +248,28 @@
       "label": "Le vol sans la loi",
       "stage": "vol",
       "say": [
-        { "image": "images/sea.png", "alt": "La mer." },
-        { "text": "Bien. Imaginez que vous avez échoué avec un groupe de survivants sur une île déserte dépourvue de la juridiction d'un état. Sans votre permission, quelqu'un s'empare des vivres que vous aviez rassemblés précédemment." }
+        {
+          "image": "images/sea.png",
+          "alt": "La mer."
+        },
+        {
+          "text": "Bien. Imaginez que vous avez échoué avec un groupe de survivants sur une île déserte dépourvue de la juridiction d'un état. Sans votre permission, quelqu'un s'empare des vivres que vous aviez rassemblés précédemment."
+        }
       ],
       "ask": "J'appelle cela du vol, pas vous ?",
       "choices": [
-        { "id": "non", "label": "Non, le vol existe seulement dans un cadre légal. On ne peut pas parler de vol en dehors de la juridiction légale de l'état.", "once": true, "next": "surfers" },
-        { "id": "oui", "label": "Oui, c'est du vol.", "once": true, "next": "extorsion" }
+        {
+          "id": "non",
+          "label": "Non, le vol existe seulement dans un cadre légal. On ne peut pas parler de vol en dehors de la juridiction légale de l'état.",
+          "once": true,
+          "next": "surfers"
+        },
+        {
+          "id": "oui",
+          "label": "Oui, c'est du vol.",
+          "once": true,
+          "next": "extorsion"
+        }
       ]
     },
     {
@@ -176,9 +278,33 @@
       "stage": "vol",
       "ask": "Parmi les activités suivantes de l'état, laquelle désapprouvez-vous le plus ?",
       "choices": [
-        { "id": "bombardements", "label": "Bombarder des civils.", "set": { "cible": "les bombardements" }, "once": true, "next": "injustifie-exemple" },
-        { "id": "subventions", "label": "Les subventions aux corporations.", "set": { "cible": "les subventions aux corporations" }, "once": true, "next": "injustifie-exemple" },
-        { "id": "surveillance", "label": "La surveillance de masse.", "set": { "cible": "la surveillance de masse" }, "once": true, "next": "injustifie-exemple" }
+        {
+          "id": "bombardements",
+          "label": "Bombarder des civils.",
+          "set": {
+            "cible": "les bombardements"
+          },
+          "once": true,
+          "next": "injustifie-exemple"
+        },
+        {
+          "id": "subventions",
+          "label": "Les subventions aux corporations.",
+          "set": {
+            "cible": "les subventions aux corporations"
+          },
+          "once": true,
+          "next": "injustifie-exemple"
+        },
+        {
+          "id": "surveillance",
+          "label": "La surveillance de masse.",
+          "set": {
+            "cible": "la surveillance de masse"
+          },
+          "once": true,
+          "next": "injustifie-exemple"
+        }
       ]
     },
     {
@@ -187,8 +313,16 @@
       "stage": "vol",
       "ask": "Seriez-vous d'accord pour dire que la part des impôts qui financent {{cible}} est un bon exemple d'appropriation *injustifiée* ?",
       "choices": [
-        { "id": "oui", "label": "Oui, d'accord.", "next": "en-partie-vol" },
-        { "id": "non", "label": "Non.", "next": "desaccord" }
+        {
+          "id": "oui",
+          "label": "Oui, d'accord.",
+          "next": "en-partie-vol"
+        },
+        {
+          "id": "non",
+          "label": "Non.",
+          "next": "desaccord"
+        }
       ]
     },
     {
@@ -197,8 +331,21 @@
       "stage": "vol",
       "ask": "Vous pensez donc que les taxes et impôts sont en partie de l'appropriation justifiée, et en partie du vol. Ou bien ?",
       "choices": [
-        { "id": "revenir", "label": "Attendez, laissez-moi revenir en arrière pour répondre autrement.", "once": true, "next": "injustifie-exemple" },
-        { "id": "oui", "label": "Oui.", "set": { "en_partie": true }, "once": true, "next": "en-partie-vol-suite" }
+        {
+          "id": "revenir",
+          "label": "Attendez, laissez-moi revenir en arrière pour répondre autrement.",
+          "once": true,
+          "next": "injustifie-exemple"
+        },
+        {
+          "id": "oui",
+          "label": "Oui.",
+          "set": {
+            "en_partie": true
+          },
+          "once": true,
+          "next": "en-partie-vol-suite"
+        }
       ]
     },
     {
@@ -206,16 +353,25 @@
       "label": "Pourquoi la totalité ?",
       "stage": "vol",
       "say": [
-        { "text": "C'est pas faux." }
+        {
+          "text": "C'est pas faux."
+        }
       ],
       "ask": "Voudriez-vous savoir pourquoi certains affirment que la *totalité* des taxes et impôts constitue un vol ?",
       "choices": [
-        { "id": "non", "label": "Non merci. J'ai peur.", "once": true, "next": "avis" },
+        {
+          "id": "non",
+          "label": "Non merci. J'ai peur.",
+          "once": true,
+          "next": "avis"
+        },
         {
           "id": "oui",
           "label": "Oui, allez-y.",
           "reply": [
-            { "text": "Très bien, à partir de maintenant, nous considérons que les taxes et impôts ne financent que les programmes que vous approuvez." }
+            {
+              "text": "Très bien, à partir de maintenant, nous considérons que les taxes et impôts ne financent que les programmes que vous approuvez."
+            }
           ],
           "once": true,
           "next": "objections"
@@ -227,14 +383,30 @@
       "label": "L'extorsion",
       "stage": "vol",
       "say": [
-        { "text": "Parfait. Nous sommes d'accord : les concepts de propriété et de vol sont applicables en l'absence d'un état." },
-        { "text": "L'extorsion est une forme de vol où le voleur s'approprie les biens de ses victimes en les menaçant de violences physiques. Les libertariens affirment que les impôts et les taxes correspondent à la définition de l'extorsion." },
-        { "image": "images/bars.png", "alt": "Des barreaux de prison." },
-        { "text": "Quand l'état taxe « ses » citoyens, cela signifie que l'état exige un paiement sous la menace de l'usage de la force : si vous ne payez pas, des employés armés de l'état vous enlèvent et vous enferment dans une cage. Si vous vous défendez, ils vous tuent. C'est un cas on ne peut plus clair d'appropriation sans consentement." },
-        { "quote": "Les impôts sont le prix que nous payons pour avoir échoué à construire une société civilisée. Plus le niveau d'imposition est élevé, plus l'échec est grand. L'État totalitaire à planification centrale représente l'échec complet du monde civilisé, tandis qu'une société complètement volontaire constitue son succès ultime.", "by": "Mark Skousen" }
+        {
+          "text": "Parfait. Nous sommes d'accord : les concepts de propriété et de vol sont applicables en l'absence d'un état."
+        },
+        {
+          "text": "L'extorsion est une forme de vol où le voleur s'approprie les biens de ses victimes en les menaçant de violences physiques. Les libertariens affirment que les impôts et les taxes correspondent à la définition de l'extorsion."
+        },
+        {
+          "image": "images/bars.png",
+          "alt": "Des barreaux de prison."
+        },
+        {
+          "text": "Quand l'état taxe « ses » citoyens, cela signifie que l'état exige un paiement sous la menace de l'usage de la force : si vous ne payez pas, des employés armés de l'état vous enlèvent et vous enferment dans une cage. Si vous vous défendez, ils vous tuent. C'est un cas on ne peut plus clair d'appropriation sans consentement."
+        },
+        {
+          "quote": "Les impôts sont le prix que nous payons pour avoir échoué à construire une société civilisée. Plus le niveau d'imposition est élevé, plus l'échec est grand. L'État totalitaire à planification centrale représente l'échec complet du monde civilisé, tandis qu'une société complètement volontaire constitue son succès ultime.",
+          "by": "Mark Skousen"
+        }
       ],
       "choices": [
-        { "id": "continuer", "label": "Continuer", "next": "objections" }
+        {
+          "id": "continuer",
+          "label": "Continuer",
+          "next": "objections"
+        }
       ]
     },
     {
@@ -242,18 +414,35 @@
       "label": "Les surfers",
       "stage": "vol",
       "say": [
-        { "text": "Je pense comprendre l'importance que vous accordez au cadre légal pour définir taxes et vol." },
-        { "text": "Vous semblez adhérer à la ligne de pensée de [Jeremy Bentham](https://www.wikiberal.org/wiki/Jeremy_Bentham)." },
-        { "quote": "La propriété n'existe pas dans l'état de nature : elle ne prend forme qu'au travers de la loi. […] Propriété et loi naissent ensemble, et meurent ensemble. Avant les lois, la propriété n'existait pas ; éliminez les lois, et la propriété disparaît.", "by": "Jeremy Bentham" },
-        { "text": "Toutefois, cette conception ne requiert pas l'intervention d'une autorité centrale." },
-        { "text": "Avez-vous déjà entendu parler des droits de propriété entre surfers ?\n[Property Rights To Surf Breaks](https://www.perc.org/2010/10/26/new-in-perc-reports-property-rights-to-surf-breaks)" },
-        { "text": "Ces exemples montrent qu'il est possible d'être propriétaire d'une vague, ou de voler la vague d'un autre surfer. Ce qui nous intéresse ici est que ces normes ne sont pas codifiées, ni imposées par une autorité officielle ; elles sont pourtant respectées par les surfers. Elles constituent un bon exemple d'ordre spontané et d'émergence d'une règle par la coutume." }
+        {
+          "text": "Je pense comprendre l'importance que vous accordez au cadre légal pour définir taxes et vol."
+        },
+        {
+          "text": "Vous semblez adhérer à la ligne de pensée de [Jeremy Bentham](https://www.wikiberal.org/wiki/Jeremy_Bentham)."
+        },
+        {
+          "quote": "La propriété n'existe pas dans l'état de nature : elle ne prend forme qu'au travers de la loi. […] Propriété et loi naissent ensemble, et meurent ensemble. Avant les lois, la propriété n'existait pas ; éliminez les lois, et la propriété disparaît.",
+          "by": "Jeremy Bentham"
+        },
+        {
+          "text": "Toutefois, cette conception ne requiert pas l'intervention d'une autorité centrale."
+        },
+        {
+          "text": "Avez-vous déjà entendu parler des droits de propriété entre surfers ?\n[Property Rights To Surf Breaks](https://www.perc.org/2010/10/26/new-in-perc-reports-property-rights-to-surf-breaks)"
+        },
+        {
+          "text": "Ces exemples montrent qu'il est possible d'être propriétaire d'une vague, ou de voler la vague d'un autre surfer. Ce qui nous intéresse ici est que ces normes ne sont pas codifiées, ni imposées par une autorité officielle ; elles sont pourtant respectées par les surfers. Elles constituent un bon exemple d'ordre spontané et d'émergence d'une règle par la coutume."
+        }
       ],
       "choices": [
         {
           "id": "accord",
           "label": "OK, d'accord. Je suis d'accord avec le fait que propriété et vol ont un sens hors tout contexte légal.",
-          "reply": [ { "text": "Excellent !" } ],
+          "reply": [
+            {
+              "text": "Excellent !"
+            }
+          ],
           "once": true,
           "next": "objections"
         },
@@ -276,18 +465,31 @@
       "label": "L'ordre spontané",
       "stage": "vol",
       "say": [
-        { "text": "Bien entendu, et ils sont nombreux, par exemple le règlement intérieur d'une entreprise, d'un orchestre, d'un club sportif et de toute association privée. L'ordre spontané s'observe aussi dans les règles des sports et des jeux, l'évolution du langage, l'établissement de la monnaie (la vraie, pas celle de l'état) ou dans les arts. À plus grande échelle, l'Histoire regorge d'exemples de sociétés ayant prospéré pendant des siècles sur un modèle décentralisé (Irlande médiévale, Islande médiévale, [Moresnet](https://fr.wikipedia.org/wiki/Moresnet_neutre), etc.)." },
-        { "text": "Si l'on accepte la [propriété de soi](http://fr.liberpedia.org/Qui_est_le_propri%C3%A9taire_de_mon_corps_%3F), c'est-à-dire la souveraineté de l'individu sur lui-même indissociable de la responsabilité des conséquences de ses actes, seule une organisation sociale non fondée sur la menace de l'usage de la force est compatible avec la notion de civilisation. Plus l'état est présent et fort, plus la société manifeste sa barbarie." }
+        {
+          "text": "Bien entendu, et ils sont nombreux, par exemple le règlement intérieur d'une entreprise, d'un orchestre, d'un club sportif et de toute association privée. L'ordre spontané s'observe aussi dans les règles des sports et des jeux, l'évolution du langage, l'établissement de la monnaie (la vraie, pas celle de l'état) ou dans les arts. À plus grande échelle, l'Histoire regorge d'exemples de sociétés ayant prospéré pendant des siècles sur un modèle décentralisé (Irlande médiévale, Islande médiévale, [Moresnet](https://fr.wikipedia.org/wiki/Moresnet_neutre), etc.)."
+        },
+        {
+          "text": "Si l'on accepte la [propriété de soi](http://fr.liberpedia.org/Qui_est_le_propri%C3%A9taire_de_mon_corps_%3F), c'est-à-dire la souveraineté de l'individu sur lui-même indissociable de la responsabilité des conséquences de ses actes, seule une organisation sociale non fondée sur la menace de l'usage de la force est compatible avec la notion de civilisation. Plus l'état est présent et fort, plus la société manifeste sa barbarie."
+        }
       ],
       "choices": [
         {
           "id": "accord",
           "label": "D'accord. Propriété et vol ont un sens même en dehors d'un cadre législatif.",
-          "reply": [ { "text": "Excellent !" } ],
+          "reply": [
+            {
+              "text": "Excellent !"
+            }
+          ],
           "once": true,
           "next": "objections"
         },
-        { "id": "pas-sans-etat", "label": "Désolé, je suis incapable de concevoir la notion de propriété sans l'état.", "once": true, "next": "desaccord" }
+        {
+          "id": "pas-sans-etat",
+          "label": "Désolé, je suis incapable de concevoir la notion de propriété sans l'état.",
+          "once": true,
+          "next": "desaccord"
+        }
       ]
     },
     {
@@ -295,12 +497,39 @@
       "label": "Pas de terrain d'entente",
       "stage": "vol",
       "say": [
-        { "text": "Nous ne semblons pas pouvoir trouver un terrain d'entente. Mais nous pouvons continuer si vous le désirez." }
+        {
+          "text": "Nous ne semblons pas pouvoir trouver un terrain d'entente. Mais nous pouvons continuer si vous le désirez."
+        }
       ],
       "choices": [
-        { "id": "autrement", "label": "Une seconde, je vais répondre à cette question différemment.", "once": true, "next": "vol" },
-        { "id": "continuons", "label": "Je comprends, continuons.", "reply": [ { "text": "OK." } ], "once": true, "next": "objections" },
-        { "id": "je-m-en-vais", "label": "Non merci. Je m'en vais.", "reply": [ { "text": "No problemo." } ], "once": true, "next": "fin" }
+        {
+          "id": "autrement",
+          "label": "Une seconde, je vais répondre à cette question différemment.",
+          "once": true,
+          "next": "vol"
+        },
+        {
+          "id": "continuons",
+          "label": "Je comprends, continuons.",
+          "reply": [
+            {
+              "text": "OK."
+            }
+          ],
+          "once": true,
+          "next": "objections"
+        },
+        {
+          "id": "je-m-en-vais",
+          "label": "Non merci. Je m'en vais.",
+          "reply": [
+            {
+              "text": "No problemo."
+            }
+          ],
+          "once": true,
+          "next": "fin"
+        }
       ],
       "next": "objections"
     },
@@ -311,21 +540,43 @@
       "ask": "Alors, quelle est selon vous l'erreur la plus importante que commettent les libertariens en affirmant que l'impôt est un vol ?",
       "askAgain": "Pensez-vous que les libertariens commettent une autre erreur quand ils affirment que l'impôt est un vol ?",
       "redirects": [
-        { "if": [ { "visits": "objections", "min": 6 } ], "go": "avis" }
+        {
+          "if": [
+            {
+              "visits": "objections",
+              "min": 6
+            }
+          ],
+          "go": "avis"
+        }
       ],
       "choices": [
         {
           "id": "arret-semblant",
           "label": "J'arrête de faire semblant, l'impôt *est* un vol !",
-          "if": [ { "visits": "objections", "min": 2 }, { "var": "semblant" } ],
-          "set": { "semblant": false },
+          "if": [
+            {
+              "visits": "objections",
+              "min": 2
+            },
+            {
+              "var": "semblant"
+            }
+          ],
+          "set": {
+            "semblant": false
+          },
           "once": true,
           "next": "fin"
         },
         {
           "id": "programmes",
           "label": "Sans les programmes gouvernementaux qui ont mon adhésion, la société se porterait plus mal. Alors les impôts et taxes qui financent ces programmes sont justifiés et ne constituent pas un vol.",
-          "if": [ { "var": "en_partie" } ],
+          "if": [
+            {
+              "var": "en_partie"
+            }
+          ],
           "once": true,
           "next": "utilitarisme"
         },
@@ -345,8 +596,13 @@
           "id": "nous-gouvernement",
           "label": "*Nous* sommes le gouvernement, il est donc absurde de qualifier de vol des paiements effectués au gouvernement.",
           "reply": [
-            { "text": "Murray Rothbard expose l'impasse de la croyance selon laquelle « nous sommes le gouvernement » dans son livre [L'anatomie de l'État](https://www.amazon.fr/LAnatomie-l%C3%89tat-Murray-N-Rothbard/dp/109732625X/) ([PDF](https://www.zerocracy.xyz/))." },
-            { "quote": "Le gouvernement ne « représente », au sens précis du terme, aucunement la majorité du peuple. Et même si c'était le cas, par exemple si 70 % de la population décidait de tuer les 30 % restants, il s'agirait d'un meurtre et non pas d'un suicide collectif de la minorité exterminée.", "by": "Murray Rothbard" }
+            {
+              "text": "Murray Rothbard expose l'impasse de la croyance selon laquelle « nous sommes le gouvernement » dans son livre [L'anatomie de l'État](https://www.amazon.fr/LAnatomie-l%C3%89tat-Murray-N-Rothbard/dp/109732625X/) ([PDF](https://www.zerocracy.xyz/))."
+            },
+            {
+              "quote": "Le gouvernement ne « représente », au sens précis du terme, aucunement la majorité du peuple. Et même si c'était le cas, par exemple si 70 % de la population décidait de tuer les 30 % restants, il s'agirait d'un meurtre et non pas d'un suicide collectif de la minorité exterminée.",
+              "by": "Murray Rothbard"
+            }
           ],
           "once": true,
           "next": "objections"
@@ -361,9 +617,16 @@
           "id": "financement",
           "label": "Sans les taxes et impôts, comment financer les services publics ?",
           "reply": [
-            { "text": "De [nombreux ouvrages](https://www.zerocracy.xyz/) ont été publiés pour répondre aux questions de la provision de routes, justice, éducation, santé, philanthropie, science, défense, etc. par le marché, avec moult exemples historiques." },
-            { "image": "images/city.png", "alt": "Une ville." },
-            { "text": "Mais même si l'absence de taxes signifiait que nous devrions nous passer de tous les services actuellement fournis (imposés !) par l'état, cela n'aiderait pas à résoudre la question de savoir si c'est un vol ou pas. Les taxes et impôts pourraient être du vol *et* notre situation pourrait empirer en leur absence." }
+            {
+              "text": "De [nombreux ouvrages](https://www.zerocracy.xyz/) ont été publiés pour répondre aux questions de la provision de routes, justice, éducation, santé, philanthropie, science, défense, etc. par le marché, avec moult exemples historiques."
+            },
+            {
+              "image": "images/city.png",
+              "alt": "Une ville."
+            },
+            {
+              "text": "Mais même si l'absence de taxes signifiait que nous devrions nous passer de tous les services actuellement fournis (imposés !) par l'état, cela n'aiderait pas à résoudre la question de savoir si c'est un vol ou pas. Les taxes et impôts pourraient être du vol *et* notre situation pourrait empirer en leur absence."
+            }
           ],
           "once": true,
           "next": "objections"
@@ -371,7 +634,16 @@
         {
           "id": "compris",
           "label": "OK, je comprends pourquoi les libertariens disent que taxer, c'est voler.",
-          "if": [ { "visits": "objections", "min": 2 }, { "var": "semblant", "not": true } ],
+          "if": [
+            {
+              "visits": "objections",
+              "min": 2
+            },
+            {
+              "var": "semblant",
+              "not": true
+            }
+          ],
           "once": true,
           "next": "avis"
         }
@@ -383,19 +655,28 @@
       "label": "Sans impôts, pas de gouvernement",
       "stage": "objections",
       "say": [
-        { "text": "En effet, le gouvernement tel que nous le connaissons n'existerait pas. Mais c'est hors sujet pour la question des taxes et des impôts." }
+        {
+          "text": "En effet, le gouvernement tel que nous le connaissons n'existerait pas. Mais c'est hors sujet pour la question des taxes et des impôts."
+        }
       ],
       "choices": [
         {
           "id": "pourquoi",
           "label": "Que voulez-vous dire ?",
           "reply": [
-            { "text": "Nous cherchons à savoir si taxer, c'est voler. Les effets indésirables (pour les étatistes) ou désirables (pour les libertariens) de l'absence de l'état ne peuvent pas aider à résoudre cette question éthique. Les préférences et les opinions ne sont pas des arguments." }
+            {
+              "text": "Nous cherchons à savoir si taxer, c'est voler. Les effets indésirables (pour les étatistes) ou désirables (pour les libertariens) de l'absence de l'état ne peuvent pas aider à résoudre cette question éthique. Les préférences et les opinions ne sont pas des arguments."
+            }
           ],
           "once": true,
           "next": "objections"
         },
-        { "id": "accord", "label": "D'accord. J'aimerais toutefois revenir sur la question.", "once": true, "next": "objections" }
+        {
+          "id": "accord",
+          "label": "D'accord. J'aimerais toutefois revenir sur la question.",
+          "once": true,
+          "next": "objections"
+        }
       ]
     },
     {
@@ -403,12 +684,24 @@
       "label": "L'ordinateur du voisin",
       "stage": "objections",
       "say": [
-        { "text": "Imaginez le scénario suivant : vous prenez et vendez l'ordinateur de votre voisin, puis faites don du revenu de la vente au meilleur organisme de charité que vous connaissez. Votre voisin subit un tort. Mais si cette vente a permis de sauver une vie, nous pourrions dire que la société se porte finalement mieux, selon le point de vue *utilitariste*." }
+        {
+          "text": "Imaginez le scénario suivant : vous prenez et vendez l'ordinateur de votre voisin, puis faites don du revenu de la vente au meilleur organisme de charité que vous connaissez. Votre voisin subit un tort. Mais si cette vente a permis de sauver une vie, nous pourrions dire que la société se porte finalement mieux, selon le point de vue *utilitariste*."
+        }
       ],
       "ask": "Cela signifie-t-il que l'acte de prendre l'ordinateur n'était pas un vol ?",
       "choices": [
-        { "id": "non", "label": "Non. D'accord, une appropriation peut être bénéfique à la société et être qualifiée de vol.", "once": true, "next": "objections" },
-        { "id": "imprevisible", "label": "Ce serait un vol, selon moi, seulement car le résultat final n'était pas prévisible, tandis que le transfert de richesses de l'état est planifié et suit des règles strictes. L'imprévisibilité érode notre confiance et nuit à tous.", "once": true, "next": "utilitarisme-suite" }
+        {
+          "id": "non",
+          "label": "Non. D'accord, une appropriation peut être bénéfique à la société et être qualifiée de vol.",
+          "once": true,
+          "next": "objections"
+        },
+        {
+          "id": "imprevisible",
+          "label": "Ce serait un vol, selon moi, seulement car le résultat final n'était pas prévisible, tandis que le transfert de richesses de l'état est planifié et suit des règles strictes. L'imprévisibilité érode notre confiance et nuit à tous.",
+          "once": true,
+          "next": "utilitarisme-suite"
+        }
       ]
     },
     {
@@ -421,12 +714,19 @@
           "id": "oui",
           "label": "Oui.",
           "reply": [
-            { "text": "Vous semblez voir l'état, tout au moins l'état idéal, comme une entité capable d'optimiser la coordination sociale et d'améliorer ainsi le sort de tous. C'est un point de vue [utilitariste](https://www.wikiberal.org/wiki/Utilitarisme) et [interventionniste](https://www.wikiberal.org/wiki/Interventionnisme). Ludwig von Mises a démontré pourquoi c'est [une voie sans issue](https://fr.wikipedia.org/wiki/Ludwig_von_Mises#Le_calcul_%C3%A9conomique_et_l'%C3%A9conomie_socialiste), et Hans-Hermann Hoppe a démontré en quoi c'est contraire à [l'éthique](https://www.wikiberal.org/wiki/%C3%89thique_de_l%27argumentation)." }
+            {
+              "text": "Vous semblez voir l'état, tout au moins l'état idéal, comme une entité capable d'optimiser la coordination sociale et d'améliorer ainsi le sort de tous. C'est un point de vue [utilitariste](https://www.wikiberal.org/wiki/Utilitarisme) et [interventionniste](https://www.wikiberal.org/wiki/Interventionnisme). Ludwig von Mises a démontré pourquoi c'est [une voie sans issue](https://fr.wikipedia.org/wiki/Ludwig_von_Mises#Le_calcul_%C3%A9conomique_et_l'%C3%A9conomie_socialiste), et Hans-Hermann Hoppe a démontré en quoi c'est contraire à [l'éthique](https://www.wikiberal.org/wiki/%C3%89thique_de_l%27argumentation)."
+            }
           ],
           "once": true,
           "next": "avis"
         },
-        { "id": "non", "label": "Non. D'accord, une appropriation peut être bénéfique à la société et être qualifiée de vol.", "once": true, "next": "objections" }
+        {
+          "id": "non",
+          "label": "Non. D'accord, une appropriation peut être bénéfique à la société et être qualifiée de vol.",
+          "once": true,
+          "next": "objections"
+        }
       ]
     },
     {
@@ -436,35 +736,67 @@
       "ask": "Comment est-on parvenu à cet accord ?",
       "askAgain": "Y a-t-il une autre raison pour laquelle les gens payent des taxes ?",
       "redirects": [
-        { "if": [ { "visits": "consentement", "min": 5 } ], "go": "objections" }
+        {
+          "if": [
+            {
+              "visits": "consentement",
+              "min": 5
+            }
+          ],
+          "go": "objections"
+        }
       ],
       "choices": [
         {
           "id": "volontaire",
           "label": "La plupart des gens paient leurs taxes volontairement. S'il y a consentement, il ne peut y avoir vol.",
           "reply": [
-            { "text": "Il est difficile d'évaluer quelle proportion paie ses taxes par peur des représailles du gouvernement, qui peuvent culminer en violence physique et emprisonnement." },
-            { "image": "images/donations.png", "alt": "Une urne de dons." },
-            { "text": "Vous paieriez sans doute vos impôts même s'il était sans conséquence de refuser. Imaginons qu'une majorité pense comme vous, pour qui les actuelles menaces de violence du gouvernement sont redondantes. Dans ce scénario où les impôts sont facultatifs, un certain nombre de personnes s'abstiendrait de payer. Donc pour ces personnes au moins, les montants qu'elles sont obligées de payer actuellement sont pris sans leur consentement." }
+            {
+              "text": "Il est difficile d'évaluer quelle proportion paie ses taxes par peur des représailles du gouvernement, qui peuvent culminer en violence physique et emprisonnement."
+            },
+            {
+              "image": "images/donations.png",
+              "alt": "Une urne de dons."
+            },
+            {
+              "text": "Vous paieriez sans doute vos impôts même s'il était sans conséquence de refuser. Imaginons qu'une majorité pense comme vous, pour qui les actuelles menaces de violence du gouvernement sont redondantes. Dans ce scénario où les impôts sont facultatifs, un certain nombre de personnes s'abstiendrait de payer. Donc pour ces personnes au moins, les montants qu'elles sont obligées de payer actuellement sont pris sans leur consentement."
+            }
           ],
           "once": true,
           "next": "consentement"
         },
-        { "id": "elections", "label": "Les citoyens élisent démocratiquement les politiciens qui gèrent les taxes.", "once": true, "next": "elections" },
+        {
+          "id": "elections",
+          "label": "Les citoyens élisent démocratiquement les politiciens qui gèrent les taxes.",
+          "once": true,
+          "next": "elections"
+        },
         {
           "id": "residence",
           "label": "Votre résidence dans un pays signifie votre accord implicite pour en accepter les règles de l'état, y compris la taxation.",
           "reply": [
-            { "text": "Cela sous-entend que l'état est le propriétaire légitime de tout le territoire. Sinon il n'aurait aucune légitimité à imposer ses règles à quiconque, tout comme je n'ai pas le droit de vous imposer mes règles à l'intérieur de votre domicile." }
+            {
+              "text": "Cela sous-entend que l'état est le propriétaire légitime de tout le territoire. Sinon il n'aurait aucune légitimité à imposer ses règles à quiconque, tout comme je n'ai pas le droit de vous imposer mes règles à l'intérieur de votre domicile."
+            }
           ],
           "once": true,
           "next": "territoire"
         },
-        { "id": "revolution", "label": "Les citoyens ont le droit de renverser un gouvernement qui ne les représente pas. Tant qu'une révolution n'a pas lieu, ils considèrent le gouvernement comme légitime.", "once": true, "next": "revolution" },
+        {
+          "id": "revolution",
+          "label": "Les citoyens ont le droit de renverser un gouvernement qui ne les représente pas. Tant qu'une révolution n'a pas lieu, ils considèrent le gouvernement comme légitime.",
+          "once": true,
+          "next": "revolution"
+        },
         {
           "id": "admettre",
           "label": "OK, j'admets que tout le monde ne consent pas à l'impôt.",
-          "if": [ { "visits": "consentement", "min": 2 } ],
+          "if": [
+            {
+              "visits": "consentement",
+              "min": 2
+            }
+          ],
           "next": "objections"
         }
       ],
@@ -475,15 +807,22 @@
       "label": "Les élections",
       "stage": "objections",
       "say": [
-        { "image": "images/ballots.png", "alt": "Des bulletins de vote." },
-        { "text": "Cette position introduit de nombreux [problèmes](http://www.zerocratie.org/p/0-le-contrat-social.html). Même en admettant que la démocratie soit un processus [justifiable](https://youtu.be/ogBCIK0zm5o), voter pour un candidat n'est pas synonyme de soutenir les règles qu'il imposera une fois élu : un vote peut par exemple être défensif, dans une stratégie du « moindre mal ». De plus, les gagnants de ces concours de popularité appelés [élections](http://www.zerocratie.org/p/6-la-redemption.html) n'ont souvent le soutien exprimé que d'une minorité de la population : même la condition « loi du plus nombreux » de la [démocratie](http://www.amazon.fr/D%C3%A9mocratie-dieu-qui-%C3%A9chou%C3%A9-redistribution/dp/1698417160/) n'est pas respectée." }
+        {
+          "image": "images/ballots.png",
+          "alt": "Des bulletins de vote."
+        },
+        {
+          "text": "Cette position introduit de nombreux [problèmes](http://www.zerocratie.org/p/0-le-contrat-social.html). Même en admettant que la démocratie soit un processus [justifiable](https://youtu.be/ogBCIK0zm5o), voter pour un candidat n'est pas synonyme de soutenir les règles qu'il imposera une fois élu : un vote peut par exemple être défensif, dans une stratégie du « moindre mal ». De plus, les gagnants de ces concours de popularité appelés [élections](http://www.zerocratie.org/p/6-la-redemption.html) n'ont souvent le soutien exprimé que d'une minorité de la population : même la condition « loi du plus nombreux » de la [démocratie](http://www.amazon.fr/D%C3%A9mocratie-dieu-qui-%C3%A9chou%C3%A9-redistribution/dp/1698417160/) n'est pas respectée."
+        }
       ],
       "choices": [
         {
           "id": "continuer",
           "label": "Continuer",
           "reply": [
-            { "text": "Ainsi cette idée que « le peuple » a élu les personnes au pouvoir occulte le fait qu'au mieux une majorité numérique a voté pour elles. Le résultat des élections ne peut donc pas justifier que « les citoyens » ont donné leur consentement à l'impôt, puisque dans le meilleur des cas une minorité s'y oppose." }
+            {
+              "text": "Ainsi cette idée que « le peuple » a élu les personnes au pouvoir occulte le fait qu'au mieux une majorité numérique a voté pour elles. Le résultat des élections ne peut donc pas justifier que « les citoyens » ont donné leur consentement à l'impôt, puisque dans le meilleur des cas une minorité s'y oppose."
+            }
           ],
           "next": "consentement"
         }
@@ -494,17 +833,28 @@
       "label": "Le droit de renverser le gouvernement",
       "stage": "objections",
       "say": [
-        { "text": "Une révolte populaire est un bon indice de l'*illégitimité* d'un gouvernement, mais l'absence d'une telle révolte ne confirme pas sa *légitimité*." },
-        { "text": "Bien qu'une population soit suffisamment forte pour renverser son gouvernement, un tel projet est très risqué. La puissance de surveillance et d'agression du gouvernement est disproportionnée par rapport à celle des individus, les instigateurs d'une révolte peuvent s'attendre à être éliminés rapidement. À moins qu'une énorme partie de la population se soulève spontanément et simultanément, les chances de succès sont minces." }
+        {
+          "text": "Une révolte populaire est un bon indice de l'*illégitimité* d'un gouvernement, mais l'absence d'une telle révolte ne confirme pas sa *légitimité*."
+        },
+        {
+          "text": "Bien qu'une population soit suffisamment forte pour renverser son gouvernement, un tel projet est très risqué. La puissance de surveillance et d'agression du gouvernement est disproportionnée par rapport à celle des individus, les instigateurs d'une révolte peuvent s'attendre à être éliminés rapidement. À moins qu'une énorme partie de la population se soulève spontanément et simultanément, les chances de succès sont minces."
+        }
       ],
       "choices": [
         {
           "id": "continuer",
           "label": "Continuer",
           "reply": [
-            { "image": "images/plane.png", "alt": "Un avion." },
-            { "text": "Voici une analogie. Lors d'une prise d'otages, le fait que personne ne tente de désarmer les criminels ne signifie pas que les otages consentent à leur situation. Parmi ceux qui souhaitent se débarrasser des criminels, chacun évalue les risques et redoute bien entendu les conséquences de l'échec probable d'une tentative de libération." },
-            { "text": "D'autre part, tout le monde n'est pas d'accord à propos du gouvernement et de sa légitimité. Le nombre des opposants peut être trop faible pour le renverser, même avec la meilleure des stratégies. Dans ce cas, les risques d'une tentative de révolution sont encore plus grands. La réticence à se mettre en danger en attaquant le gouvernement n'est pas du tout synonyme de consentement à son règne." }
+            {
+              "image": "images/plane.png",
+              "alt": "Un avion."
+            },
+            {
+              "text": "Voici une analogie. Lors d'une prise d'otages, le fait que personne ne tente de désarmer les criminels ne signifie pas que les otages consentent à leur situation. Parmi ceux qui souhaitent se débarrasser des criminels, chacun évalue les risques et redoute bien entendu les conséquences de l'échec probable d'une tentative de libération."
+            },
+            {
+              "text": "D'autre part, tout le monde n'est pas d'accord à propos du gouvernement et de sa légitimité. Le nombre des opposants peut être trop faible pour le renverser, même avec la meilleure des stratégies. Dans ce cas, les risques d'une tentative de révolution sont encore plus grands. La réticence à se mettre en danger en attaquant le gouvernement n'est pas du tout synonyme de consentement à son règne."
+            }
           ],
           "next": "consentement"
         }
@@ -515,10 +865,16 @@
       "label": "L'état ne possède pas le territoire",
       "stage": "objections",
       "say": [
-        { "text": "L'état n'est pas le propriétaire du territoire. Une personne devient propriétaire d'un bien soit en étant la première à le trouver et à l'utiliser ([homesteading](https://en.wikipedia.org/wiki/Homestead_principle), ou appropriation initiale d'un bien sans propriétaire), soit par transfert volontaire du propriétaire précédent." }
+        {
+          "text": "L'état n'est pas le propriétaire du territoire. Une personne devient propriétaire d'un bien soit en étant la première à le trouver et à l'utiliser ([homesteading](https://en.wikipedia.org/wiki/Homestead_principle), ou appropriation initiale d'un bien sans propriétaire), soit par transfert volontaire du propriétaire précédent."
+        }
       ],
       "choices": [
-        { "id": "continuer", "label": "Continuer", "next": "territoire-suite" }
+        {
+          "id": "continuer",
+          "label": "Continuer",
+          "next": "territoire-suite"
+        }
       ]
     },
     {
@@ -526,16 +882,27 @@
       "label": "La conquête du territoire",
       "stage": "objections",
       "say": [
-        { "image": "images/m16.png", "alt": "Un fusil d'assaut." },
-        { "text": "Le contrôle exercé par l'état sur le territoire est le fruit soit de sa conquête, soit de menaces d'usage de la force. Sa revendication sur le territoire n'est pas fondée sur une chaîne de transferts volontaires ou d'usage initial (homesteading). L'état ne peut pas être le propriétaire légitime du territoire." }
+        {
+          "image": "images/m16.png",
+          "alt": "Un fusil d'assaut."
+        },
+        {
+          "text": "Le contrôle exercé par l'état sur le territoire est le fruit soit de sa conquête, soit de menaces d'usage de la force. Sa revendication sur le territoire n'est pas fondée sur une chaîne de transferts volontaires ou d'usage initial (homesteading). L'état ne peut pas être le propriétaire légitime du territoire."
+        }
       ],
       "choices": [
-        { "id": "je-vois", "label": "Je vois.", "next": "consentement" },
+        {
+          "id": "je-vois",
+          "label": "Je vois.",
+          "next": "consentement"
+        },
         {
           "id": "terres-conquises",
           "label": "Pourtant beaucoup de monde vit sur des terrains pris par la force. Cela signifie-t-il que l'on ne peut plus être propriétaire d'un terrain ?",
           "reply": [
-            { "text": "Non. Un terrain peut être abandonné. Au cours des conquêtes, il est fréquent que les héritiers légitimes de terrains aient disparu ou ne soient plus identifiables. Dans ce cas, le terrain est considéré comme abandonné. Si un héritier se manifeste avec une preuve de son droit à un terrain, l'occupant actuel doit le lui restituer." }
+            {
+              "text": "Non. Un terrain peut être abandonné. Au cours des conquêtes, il est fréquent que les héritiers légitimes de terrains aient disparu ou ne soient plus identifiables. Dans ce cas, le terrain est considéré comme abandonné. Si un héritier se manifeste avec une preuve de son droit à un terrain, l'occupant actuel doit le lui restituer."
+            }
           ],
           "once": true,
           "next": "territoire-abandon"
@@ -551,7 +918,9 @@
           "id": "continuer",
           "label": "Continuer",
           "reply": [
-            { "text": "Après la prise de possession d'un territoire par le biais de son occupation, quand bien même le terrain aurait été abandonné par ses propriétaires, un état n'en est toujours pas le propriétaire légitime, pour la simple raison qu'il n'en utilise pas la plus grande partie. Il menace seulement de violences physiques quiconque tente d'utiliser le terrain sans son autorisation." }
+            {
+              "text": "Après la prise de possession d'un territoire par le biais de son occupation, quand bien même le terrain aurait été abandonné par ses propriétaires, un état n'en est toujours pas le propriétaire légitime, pour la simple raison qu'il n'en utilise pas la plus grande partie. Il menace seulement de violences physiques quiconque tente d'utiliser le terrain sans son autorisation."
+            }
           ],
           "next": "consentement"
         }
@@ -562,11 +931,20 @@
       "label": "Le paiement des services",
       "stage": "objections",
       "say": [
-        { "image": "images/coins.png", "alt": "Des pièces de monnaie." },
-        { "text": "L'état fournit des services qui bénéficient à beaucoup de gens. Cependant, il est indéniable que ces services ne sont pas offerts sur une base volontaire, mais sont imposés. Or parmi ceux qui les financent, tous ne les approuvent pas." }
+        {
+          "image": "images/coins.png",
+          "alt": "Des pièces de monnaie."
+        },
+        {
+          "text": "L'état fournit des services qui bénéficient à beaucoup de gens. Cependant, il est indéniable que ces services ne sont pas offerts sur une base volontaire, mais sont imposés. Or parmi ceux qui les financent, tous ne les approuvent pas."
+        }
       ],
       "choices": [
-        { "id": "continuer", "label": "Continuer", "next": "services-impopulaires" }
+        {
+          "id": "continuer",
+          "label": "Continuer",
+          "next": "services-impopulaires"
+        }
       ]
     },
     {
@@ -574,14 +952,30 @@
       "label": "Les services impopulaires",
       "stage": "objections",
       "redirects": [
-        { "if": [ { "var": "en_partie" } ], "go": "services-fin" }
+        {
+          "if": [
+            {
+              "var": "en_partie"
+            }
+          ],
+          "go": "services-fin"
+        }
       ],
       "say": [
-        { "image": "images/bomb.png", "alt": "Une bombe." },
-        { "text": "Parallèlement aux services qu'un grand nombre approuve, l'état procède à bon nombre d'opérations nettement moins populaires et extrêmement onéreuses, comme le bombardement des citoyens de pays étrangers, la surveillance de masse, les privilèges accordés aux corporations, la destruction de l'environnement, etc. Non seulement ces activités ne sont pas demandées par la majorité (même si elle n'a aucune légitimité à imposer sa volonté, celle-ci est de toute façon bafouée dans ces cas précis), mais elles sont de plus l'objet d'une vive opposition de la plupart des gens, et tout le monde est pourtant contraint de les financer." }
+        {
+          "image": "images/bomb.png",
+          "alt": "Une bombe."
+        },
+        {
+          "text": "Parallèlement aux services qu'un grand nombre approuve, l'état procède à bon nombre d'opérations nettement moins populaires et extrêmement onéreuses, comme le bombardement des citoyens de pays étrangers, la surveillance de masse, les privilèges accordés aux corporations, la destruction de l'environnement, etc. Non seulement ces activités ne sont pas demandées par la majorité (même si elle n'a aucune légitimité à imposer sa volonté, celle-ci est de toute façon bafouée dans ces cas précis), mais elles sont de plus l'objet d'une vive opposition de la plupart des gens, et tout le monde est pourtant contraint de les financer."
+        }
       ],
       "choices": [
-        { "id": "continuer", "label": "Continuer", "next": "services-fin" }
+        {
+          "id": "continuer",
+          "label": "Continuer",
+          "next": "services-fin"
+        }
       ]
     },
     {
@@ -589,10 +983,16 @@
       "label": "Le contrat social",
       "stage": "objections",
       "say": [
-        { "text": "Une entreprise privée qui se comporterait ainsi serait unanimement condamnée : imposer des « services » non souhaités et extorquer un montant arbitraire pour leur paiement ne susciterait que peu d'approbation. Personne ne considérerait l'exigence de ce paiement comme légitime. Alors, que vous soyez heureux ou non de les payer, les impôts ne satisfont pas à la définition d'un paiement pour un service rendu. Le [contrat social](http://www.zerocratie.org/p/0-le-contrat-social.html) est frauduleux." }
+        {
+          "text": "Une entreprise privée qui se comporterait ainsi serait unanimement condamnée : imposer des « services » non souhaités et extorquer un montant arbitraire pour leur paiement ne susciterait que peu d'approbation. Personne ne considérerait l'exigence de ce paiement comme légitime. Alors, que vous soyez heureux ou non de les payer, les impôts ne satisfont pas à la définition d'un paiement pour un service rendu. Le [contrat social](http://www.zerocratie.org/p/0-le-contrat-social.html) est frauduleux."
+        }
       ],
       "choices": [
-        { "id": "continuer", "label": "Continuer", "next": "objections" }
+        {
+          "id": "continuer",
+          "label": "Continuer",
+          "next": "objections"
+        }
       ]
     },
     {
@@ -605,24 +1005,44 @@
           "id": "non",
           "label": "Non. Je ne suis toujours pas d'accord.",
           "reply": [
-            { "image": "images/thumbdown.png", "alt": "Un pouce vers le bas." },
-            { "text": "[C'est dommage](https://www.contrepoints.org/2016/10/12/268629-limpot-nest-plus-vol/)." }
+            {
+              "image": "images/thumbdown.png",
+              "alt": "Un pouce vers le bas."
+            },
+            {
+              "text": "[C'est dommage](https://www.contrepoints.org/2016/10/12/268629-limpot-nest-plus-vol/)."
+            }
           ],
           "next": "fin"
         },
-        { "id": "peut-etre", "label": "Peut-être. Je vais y réfléchir.", "reply": [ { "text": "À bientôt." } ], "next": "fin" },
+        {
+          "id": "peut-etre",
+          "label": "Peut-être. Je vais y réfléchir.",
+          "reply": [
+            {
+              "text": "À bientôt."
+            }
+          ],
+          "next": "fin"
+        },
         {
           "id": "vol-legitime",
           "label": "D'accord, taxer c'est voler. Mais taxation et vol privé sont très différents. Or ces différences rendent la taxation légitime, contrairement au vol privé.",
           "reply": [
-            { "text": "C'est un bon début. Il reste cependant à analyser cette vilaine tendance [utilitariste](https://www.wikiberal.org/wiki/Utilitarisme)." }
+            {
+              "text": "C'est un bon début. Il reste cependant à analyser cette vilaine tendance [utilitariste](https://www.wikiberal.org/wiki/Utilitarisme)."
+            }
           ],
           "next": "fin"
         },
         {
           "id": "oui",
           "label": "Oui, j'ai compris que la taxation *est* un vol et sa légitimité me semble de plus en plus faible.",
-          "reply": [ { "text": "Excellent ! Heureux d'avoir pu contribuer." } ],
+          "reply": [
+            {
+              "text": "Excellent ! Heureux d'avoir pu contribuer."
+            }
+          ],
           "next": "fin"
         }
       ]
@@ -634,8 +1054,20 @@
       "end": true,
       "title": "Merci d'avoir pris le temps de participer à cette conversation.",
       "say": [
-        { "text": "*C'est terminé. Vous pouvez désormais cesser de faire semblant de contester que taxer, c'est voler !*", "if": [ { "var": "semblant" } ] },
-        { "text": "Plus de lecture [ici](http://www.zerocracy.xyz)." }
+        {
+          "text": "*C'est terminé. Vous pouvez désormais cesser de faire semblant de contester que taxer, c'est voler !*",
+          "if": [
+            {
+              "var": "semblant"
+            }
+          ]
+        },
+        {
+          "text": "Plus de lecture [ici](http://www.zerocracy.xyz)."
+        },
+        {
+          "text": "Envie d'aller encore plus loin ? Tous nos livres conseillés vous attendent dans la [Librairie](/librairie)."
+        }
       ]
     }
   ]
