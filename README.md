@@ -11,7 +11,7 @@ It is the French adaptation, by Viande Tiède, of Tomasz Kaye's [Is Taxation The
 | Path | What it is |
 | --- | --- |
 | `site/` | The page as published: `index.html`, `conversation.css`, `conversation.js` (the screens), `flow-engine.js` (the rules), `conversation.json` (the script), images, fonts. Same look as the Diagnostic libéral (Quiz Liberal). |
-| `site/barre.js` | The top bar of libertarien.net. A copy of `barre.js` of the Naufrages project: keep them identical, and raise its `?v=` in `index.html`. |
+| Top bar | The one of libertarien.net: `/barre`, from the MDL project (`web/barre.js`, links in `web/menu.json`). Nothing to change here when the menu changes. In a local preview the page keeps its own simple header. |
 | `site/conversation.json` | The whole conversation: parts, steps, answers, and which step follows which answer. The format is described at the top of `flow-engine.js`. |
 | `tools/test-flow.js` | Plays every possible path through the script and fails on a dead end, an unused answer, an unreachable step or a broken reference. |
 | `tools/play-paths.js` | Clicks through paths in the real page (see the file for how). |
